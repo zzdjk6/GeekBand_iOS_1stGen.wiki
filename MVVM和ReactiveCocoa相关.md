@@ -8,4 +8,4 @@
  * [ReactiveCocoa指南二：Twitter搜索实例](http://southpeak.github.io/blog/2014/08/02/reactivecocoazhi-nan-er-:twittersou-suo-shi-li/)
  * [MVVM指南一：Flickr搜索实例](http://southpeak.github.io/blog/2014/08/08/mvvmzhi-nan-yi-:flickrsou-suo-shi-li/)
  * [MVVM指南二：Flickr搜索深入](http://southpeak.github.io/blog/2014/08/12/mvvmzhi-nan-er-:flickrsou-suo-shen-ru/)
-* [从 C-41 看 MVVM 和 ReactiveCocoa](http://blog.csdn.net/zzdjk6/article/details/46996571)
+* [从 C-41 看 MVVM 和 ReactiveCocoa](http://my.oschina.net/zzdjk6/blog/481639)
