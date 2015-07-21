@@ -11,3 +11,7 @@
 
 ## App 架构
 * [[MVVM和ReactiveCocoa相关|MVVM和ReactiveCocoa相关]]
+
+## 书
+* Effective Objective-C 中文版
+ * 链接: http://pan.baidu.com/s/1bhBlG 密码: k21x
